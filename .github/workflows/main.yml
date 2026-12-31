@@ -1,9 +1,6 @@
 name: ci
 
-on:
-  push:
-    branches:
-      - "main"
+on: workflow_dispatch
 inputs:
   - allow:
     description: "network.host,security.insecure"
